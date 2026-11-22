@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Arrive AI's Pro Forma Stockholders' Equity Now Above Nasdaq Minimum Requirement Following Recent Transactions](https://biztoc.com/x/70b1bfceef03171f)
-- [BitFuFu Earnings: Revenue Fell 79%, Yet Bitcoin Gains Doubled Q3 Profit to $24.9M](https://www.dcforecasts.com/bitcoin-news/bitfufu-earnings-q3-2026-bitcoin-fair-value-profit/)
-- [staticvet added to PyPI](https://pypi.org/project/staticvet/)
-- [Amazon - Smart Bird Feeder Camera Solar Powered 2K HD Video with AI Bird Identification $35.99](https://www.dealcatcher.com/deals/electronics/digital-cameras/smart-bird-feeder-camera-solar-powered-hd-video-with-ai-bird-identification-470466)
-- [Show HN: Hobby MQTT 3.1.1 broker written in Zig](https://github.com/threeaccents/zancudo)
+- [MCP Reference-Server v2.5.0 Security Updates Address Eight Vulnerabilities](https://forkast.news/mcp-reference-server-v2-5-0-security-updates-address-eight-vulnerabilities/)
+- [‘Link screening records with ABHA for continuity of cancer care’: Health Secretary](https://www.thehindubusinessline.com/news/national/link-screening-records-with-abha-for-continuity-of-cancer-care-health-secretary/article71728483.ece)
+- [eidos-ai 0.26.1](https://pypi.org/project/eidos-ai/0.26.1/)
+- [lgd-skillgate added to PyPI](https://pypi.org/project/lgd-skillgate/)
+- [exuvia 0.3.12](https://pypi.org/project/exuvia/0.3.12/)
 <!-- NEWS_SECTION_END -->
 
 
