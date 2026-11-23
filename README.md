@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [MCP Reference-Server v2.5.0 Security Updates Address Eight Vulnerabilities](https://forkast.news/mcp-reference-server-v2-5-0-security-updates-address-eight-vulnerabilities/)
-- [‘Link screening records with ABHA for continuity of cancer care’: Health Secretary](https://www.thehindubusinessline.com/news/national/link-screening-records-with-abha-for-continuity-of-cancer-care-health-secretary/article71728483.ece)
-- [eidos-ai 0.26.1](https://pypi.org/project/eidos-ai/0.26.1/)
-- [lgd-skillgate added to PyPI](https://pypi.org/project/lgd-skillgate/)
-- [exuvia 0.3.12](https://pypi.org/project/exuvia/0.3.12/)
+- [Before industrialization, it was difficult to separate a product from the person who made it](https://www.isegoria.net/2026/11/before-industrialization-it-was-difficult-to-separate-a-product-from-the-person-who-made-it/)
+- [hotsos 1.31.post11](https://pypi.org/project/hotsos/1.31.post11/)
+- [use-agent-os 2026.11.23](https://pypi.org/project/use-agent-os/2026.11.23/)
+- [Amazon - Greenworks 24V Speed Saw Rotary Cut 27,000 RPM 6-Piece Kit with 2Ah Battery and Charger $49.99](https://www.dealcatcher.com/deals/household/tools/greenworks-speed-saw-rotary-cut-rpm-kit-with-battery-and-charger-474430)
+- [Caption’s LLog: Sunday Photo Caption Contest (11/22/26)](https://www.lookoutlanding.com/general/151193/captions-llog-sunday-photo-caption-contest-11-22-26)
 <!-- NEWS_SECTION_END -->
 
 
