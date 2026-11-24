@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Before industrialization, it was difficult to separate a product from the person who made it](https://www.isegoria.net/2026/11/before-industrialization-it-was-difficult-to-separate-a-product-from-the-person-who-made-it/)
-- [hotsos 1.31.post11](https://pypi.org/project/hotsos/1.31.post11/)
-- [use-agent-os 2026.11.23](https://pypi.org/project/use-agent-os/2026.11.23/)
-- [Amazon - Greenworks 24V Speed Saw Rotary Cut 27,000 RPM 6-Piece Kit with 2Ah Battery and Charger $49.99](https://www.dealcatcher.com/deals/household/tools/greenworks-speed-saw-rotary-cut-rpm-kit-with-battery-and-charger-474430)
-- [Caption’s LLog: Sunday Photo Caption Contest (11/22/26)](https://www.lookoutlanding.com/general/151193/captions-llog-sunday-photo-caption-contest-11-22-26)
+- [Psychology says people who remember an embarrassing moment just as they are falling asleep may have a reason](https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-remember-an-embarrassing-moment-just-as-they-are-falling-asleep-may-experience-spontaneous-autobiographical-memories/articleshow/136095914.cms)
+- [A Manitoba couple bought their dream riverside home in 2015, but a neighbour's roaming rescue dogs sparked years of conflict; a judge has now awarded the couple C$10,100 and their neighbour C$1,000](https://timesofindia.indiatimes.com/world/rest-of-world/a-manitoba-couple-bought-their-dream-riverside-home-in-2015-but-a-neighbours-roaming-rescue-dogs-sparked-years-of-conflict-a-judge-has-now-awarded-the-couple-c10100-and-their-neighbour-c1000/articleshow/136106962.cms)
+- [Economic Liberties Statement on Nvidia Reinstating Jensen Huang, Calls for Congressional Investigation](https://www.commondreams.org/newswire/economic-liberties-statement-on-nvidia-reinstating-jensen-huang-calls-for-congressional-investigation)
+- [Birdfy Smart Solar-Powered Bird Feeder with Camera for $140 + free shipping](https://www.dealnews.com/products/Birdfy/Birdfy-Smart-Bird-Feeder-with-Camera/508291.html)
+- [Nvidia short sellers lose $12.2 billion as the stock climbs toward a $1 trillion gain](https://cryptobriefing.com/nvidia-short-sellers-lose-12-billion/)
 <!-- NEWS_SECTION_END -->
 
 
