@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Psychology says people who remember an embarrassing moment just as they are falling asleep may have a reason](https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-remember-an-embarrassing-moment-just-as-they-are-falling-asleep-may-experience-spontaneous-autobiographical-memories/articleshow/136095914.cms)
-- [A Manitoba couple bought their dream riverside home in 2015, but a neighbour's roaming rescue dogs sparked years of conflict; a judge has now awarded the couple C$10,100 and their neighbour C$1,000](https://timesofindia.indiatimes.com/world/rest-of-world/a-manitoba-couple-bought-their-dream-riverside-home-in-2015-but-a-neighbours-roaming-rescue-dogs-sparked-years-of-conflict-a-judge-has-now-awarded-the-couple-c10100-and-their-neighbour-c1000/articleshow/136106962.cms)
-- [Economic Liberties Statement on Nvidia Reinstating Jensen Huang, Calls for Congressional Investigation](https://www.commondreams.org/newswire/economic-liberties-statement-on-nvidia-reinstating-jensen-huang-calls-for-congressional-investigation)
-- [Birdfy Smart Solar-Powered Bird Feeder with Camera for $140 + free shipping](https://www.dealnews.com/products/Birdfy/Birdfy-Smart-Bird-Feeder-with-Camera/508291.html)
-- [Nvidia short sellers lose $12.2 billion as the stock climbs toward a $1 trillion gain](https://cryptobriefing.com/nvidia-short-sellers-lose-12-billion/)
+- [Jetty Pro](http://hypercritical.co/2026/11/23/jetty-pro)
+- [5-year-old charred to death after hut catches fire in Nandyal](https://timesofindia.indiatimes.com/city/vijayawada/5-year-old-charred-to-death-after-hut-catches-fire-in-nandyal/articleshow/136136521.cms)
+- [European Commission confirms data theft in EU Academy breach](https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/)
+- [Apple tightens Mac security as AI agents seek your files](https://www.foxnews.com/tech/apple-tightens-mac-security-ai-agents-seek-your-files)
+- [MoU signed to establish AI-based delivery centre in state](https://timesofindia.indiatimes.com/city/patna/mou-signed-to-establish-ai-based-delivery-centre-in-state/articleshow/136136692.cms)
 <!-- NEWS_SECTION_END -->
 
 
