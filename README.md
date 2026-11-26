@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Jetty Pro](http://hypercritical.co/2026/11/23/jetty-pro)
-- [5-year-old charred to death after hut catches fire in Nandyal](https://timesofindia.indiatimes.com/city/vijayawada/5-year-old-charred-to-death-after-hut-catches-fire-in-nandyal/articleshow/136136521.cms)
-- [European Commission confirms data theft in EU Academy breach](https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/)
-- [Apple tightens Mac security as AI agents seek your files](https://www.foxnews.com/tech/apple-tightens-mac-security-ai-agents-seek-your-files)
-- [MoU signed to establish AI-based delivery centre in state](https://timesofindia.indiatimes.com/city/patna/mou-signed-to-establish-ai-based-delivery-centre-in-state/articleshow/136136692.cms)
+- [Show HN: Animama – Open-source AI desktop companion with 3D avatars](https://github.com/raymond-van/animama)
+- [srvdb 0.4.0](https://pypi.org/project/srvdb/0.4.0/)
+- [Holiday marketing hits inflection point in 2026: What brands need to know](https://www.marketingdive.com/news/holiday-marketing-hits-inflection-point-in-2026-what-brands-need-to-know/874758/)
+- [黃仁勳回歸「AI危機結束了」？分析師揭2大未爆彈：台股恐續震盪](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b3d6c22d-4773-45b0-bc10-90fea654527c)
+- [Coherent Sinks 10% Despite $15 Million Director Buy, Applied Optoelectronics Plunges 12% as AI Selloff Deepens; Lumentum Tumbles 10%](https://biztoc.com/x/194fce7bbd08128b)
 <!-- NEWS_SECTION_END -->
 
 
