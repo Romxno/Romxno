@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Show HN: Animama – Open-source AI desktop companion with 3D avatars](https://github.com/raymond-van/animama)
-- [srvdb 0.4.0](https://pypi.org/project/srvdb/0.4.0/)
-- [Holiday marketing hits inflection point in 2026: What brands need to know](https://www.marketingdive.com/news/holiday-marketing-hits-inflection-point-in-2026-what-brands-need-to-know/874758/)
-- [黃仁勳回歸「AI危機結束了」？分析師揭2大未爆彈：台股恐續震盪](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b3d6c22d-4773-45b0-bc10-90fea654527c)
-- [Coherent Sinks 10% Despite $15 Million Director Buy, Applied Optoelectronics Plunges 12% as AI Selloff Deepens; Lumentum Tumbles 10%](https://biztoc.com/x/194fce7bbd08128b)
+- [agendo 0.1.1](https://pypi.org/project/agendo/0.1.1/)
+- [robodiag-harness 0.3.0](https://pypi.org/project/robodiag-harness/0.3.0/)
+- [Reddit’s stock has taken a battering this year, but its COO says it’s barely started banking ‘over a decade of karma’ from devoted users](https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/)
+- [Fake online stores may fool AI shopping bots on Black Friday](https://www.cbsnews.com/news/ai-shopping-agents-fake-online-stores-black-friday/)
+- [Britain calls up military reservists for first time since Cold War amid Russia threat](https://timesofindia.indiatimes.com/world/uk/britain-calls-up-military-reservists-for-first-time-since-cold-war-amid-russia-threat/articleshow/136197090.cms)
 <!-- NEWS_SECTION_END -->
 
 
