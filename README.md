@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [agendo 0.1.1](https://pypi.org/project/agendo/0.1.1/)
-- [robodiag-harness 0.3.0](https://pypi.org/project/robodiag-harness/0.3.0/)
-- [Reddit’s stock has taken a battering this year, but its COO says it’s barely started banking ‘over a decade of karma’ from devoted users](https://fortune.com/2026/11/26/reddit-coo-jen-wong-user-karma-moderator-model-ai/)
-- [Fake online stores may fool AI shopping bots on Black Friday](https://www.cbsnews.com/news/ai-shopping-agents-fake-online-stores-black-friday/)
-- [Britain calls up military reservists for first time since Cold War amid Russia threat](https://timesofindia.indiatimes.com/world/uk/britain-calls-up-military-reservists-for-first-time-since-cold-war-amid-russia-threat/articleshow/136197090.cms)
+- [US shoppers turn to AI and discounts for holiday bargains](https://www.qatar-tribune.com/article/266670/business/us-shoppers-turn-to-ai-and-discounts-for-holiday-bargains)
+- [Kanabar Advances To Semifinals In Kolkata Tennis](https://www.rediff.com/sports/report/jensi-upsets-fourth-seed-pankratova-in-itf-kolkata/20261127.htm)
+- [Former NoA president Doug Bowser apologizes for posting Nintendo-related AI image on Thanksgiving](https://gonintendo.com/contents/67625-former-noa-president-doug-bowser-apologizes-for-posting-nintendo-related-ai-image-on)
+- [When Black Friday meant black eyes as well as bargains: Chaotic queues and brawling in the aisles are now distant memory as shoppers turn to AI in hunt for savings online](https://www.dailymail.com/news/article-16326293/Black-Friday-black-eyes-bargains-brawling-shoppers-AI.html)
+- [We’d be ‘stupid’ not to: Poland defends $300M military AI deal with Palantir](https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/)
 <!-- NEWS_SECTION_END -->
 
 
