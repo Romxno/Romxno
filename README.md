@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [US shoppers turn to AI and discounts for holiday bargains](https://www.qatar-tribune.com/article/266670/business/us-shoppers-turn-to-ai-and-discounts-for-holiday-bargains)
-- [Kanabar Advances To Semifinals In Kolkata Tennis](https://www.rediff.com/sports/report/jensi-upsets-fourth-seed-pankratova-in-itf-kolkata/20261127.htm)
-- [Former NoA president Doug Bowser apologizes for posting Nintendo-related AI image on Thanksgiving](https://gonintendo.com/contents/67625-former-noa-president-doug-bowser-apologizes-for-posting-nintendo-related-ai-image-on)
-- [When Black Friday meant black eyes as well as bargains: Chaotic queues and brawling in the aisles are now distant memory as shoppers turn to AI in hunt for savings online](https://www.dailymail.com/news/article-16326293/Black-Friday-black-eyes-bargains-brawling-shoppers-AI.html)
-- [We’d be ‘stupid’ not to: Poland defends $300M military AI deal with Palantir](https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/)
+- [AI Isn't That Dangerous](https://www.verysane.ai/p/ai-isnt-that-dangerous)
+- [musubi-framework 0.2.0](https://pypi.org/project/musubi-framework/0.2.0/)
+- [brain-neural-core 1.0.10](https://pypi.org/project/brain-neural-core/1.0.10/)
+- [tokensafe 4.7.20](https://pypi.org/project/tokensafe/4.7.20/)
+- [Telegram issues security warning to iPhone users running older iOS versions](https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/)
 <!-- NEWS_SECTION_END -->
 
 
