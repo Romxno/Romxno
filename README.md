@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [glibiq-mcp 1.0.1](https://pypi.org/project/glibiq-mcp/1.0.1/)
-- [Hisense AX5140Q review: a true 5.1.4 system in my open office](https://the-gadgeteer.com/2026/11/29/hisense-ax5140q-review-a-true-5-1-4-system-in-my-open-office/)
-- [Lowes - Kobalt 24-Volt Max 1/2-in Brushless Cordless Drill/Driver Kit with 4Ah Battery and Charger $99.00](https://www.dealcatcher.com/deals/household/tools/kobalt-max-brushless-cordless-kit-with-battery-and-charger-484428)
-- [Amazon - LeapFrog Let's Record! Music Player, Teal/Pink $19.79](https://www.dealcatcher.com/deals/games-entertainment/toys-hobbies/leapfrog-music-485109)
-- [Amazon - Star Wars NERF Mandalorian Rocket Gauntlet Blaster w/ 6 Elite Darts $11.99](https://www.dealcatcher.com/deals/games-entertainment/toys-hobbies/star-wars-nerf-mandalorian-rocket-gauntlet-blaster-elite-darts-485106)
+- [Anthropic tests 14-day ‘speed limit’ on AI models building successors](https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors)
+- [Viral video shows trapped deer escaping from a pool after ripping a hole in the cover and falling in](https://www.foxnews.com/outkick-sports/viral-video-shows-trapped-deer-escaping-pool-ripping-hole-cover-falling)
+- [argus-probe 1.26.1](https://pypi.org/project/argus-probe/1.26.1/)
+- [思科携手AWS推出AI智能体安全运营解决方案](https://36kr.com/newsflashes/4092925346398977?f=rss)
+- [Minnesota High School Boys Basketball: Opening Weekend Games to Watch](https://www.minnesotasportsfan.com/minnesota-high-school-sports/minnesota-high-school-boys-basketball-opening-weekend-games-to-watch/)
 <!-- NEWS_SECTION_END -->
 
 
