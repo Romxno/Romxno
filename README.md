@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Anthropic tests 14-day ‘speed limit’ on AI models building successors](https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors)
-- [Viral video shows trapped deer escaping from a pool after ripping a hole in the cover and falling in](https://www.foxnews.com/outkick-sports/viral-video-shows-trapped-deer-escaping-pool-ripping-hole-cover-falling)
-- [argus-probe 1.26.1](https://pypi.org/project/argus-probe/1.26.1/)
-- [思科携手AWS推出AI智能体安全运营解决方案](https://36kr.com/newsflashes/4092925346398977?f=rss)
-- [Minnesota High School Boys Basketball: Opening Weekend Games to Watch](https://www.minnesotasportsfan.com/minnesota-high-school-sports/minnesota-high-school-boys-basketball-opening-weekend-games-to-watch/)
+- [Cyberattack on Greek ministries: What Chinese hackers may have been looking for and how they gained access](https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/)
+- [A Purple Public Health: When everything becomes a public health crisis](https://sandrogalea.substack.com/p/a-purple-public-health-when-everything/comments)
+- [Megaspeed reportedly gained US$13.3B in Nvidia compute contracts](https://www.digitimes.com/news/a20261202VL221/nvidia-chips-alibaba-subsidiary-2024.html)
+- [Reef mapping](https://www.openstreetmap.org/user/orangbule/diary/409766)
+- [Police have fewer than 10 digital forensics experts nationwide](https://www.freemalaysiatoday.com/category/nation/2026/12/02/police-have-fewer-than-10-digital-forensics-experts-nationwide)
 <!-- NEWS_SECTION_END -->
 
 
