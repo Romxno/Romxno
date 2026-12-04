@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Cyberattack on Greek ministries: What Chinese hackers may have been looking for and how they gained access](https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/)
-- [A Purple Public Health: When everything becomes a public health crisis](https://sandrogalea.substack.com/p/a-purple-public-health-when-everything/comments)
-- [Megaspeed reportedly gained US$13.3B in Nvidia compute contracts](https://www.digitimes.com/news/a20261202VL221/nvidia-chips-alibaba-subsidiary-2024.html)
-- [Reef mapping](https://www.openstreetmap.org/user/orangbule/diary/409766)
-- [Police have fewer than 10 digital forensics experts nationwide](https://www.freemalaysiatoday.com/category/nation/2026/12/02/police-have-fewer-than-10-digital-forensics-experts-nationwide)
+- [7 dead after suspected spurious liquor consumption in Odisha](https://timesofindia.indiatimes.com/city/bhubaneswar/7-dead-after-suspected-spurious-liquor-consumption-in-odisha/articleshow/136402994.cms)
+- [Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony](https://www.foxnews.com/politics/jensen-huang-apologize-affair-deny-giving-secrets-alleged-chinese-spy-senate-testimony)
+- [A CISO walks through executive incident response hour by hour](https://www.helpnetsecurity.com/2026/12/03/executive-incident-response-video/)
+- [中國AI擺脫輝達的重要一步？DeepSeek用華為晶片接下真實流量，還把程式碼公開了](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_447407f2-4fc3-46df-b6ca-e3ded992ff4a)
+- [Agentic AI引爆新商機！法人看好台積電、鴻海、買進名單一次看](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_013ca5ad-eb8d-47ba-b2f3-20560dd8d7f7)
 <!-- NEWS_SECTION_END -->
 
 
