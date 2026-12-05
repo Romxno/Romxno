@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [7 dead after suspected spurious liquor consumption in Odisha](https://timesofindia.indiatimes.com/city/bhubaneswar/7-dead-after-suspected-spurious-liquor-consumption-in-odisha/articleshow/136402994.cms)
-- [Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony](https://www.foxnews.com/politics/jensen-huang-apologize-affair-deny-giving-secrets-alleged-chinese-spy-senate-testimony)
-- [A CISO walks through executive incident response hour by hour](https://www.helpnetsecurity.com/2026/12/03/executive-incident-response-video/)
-- [中國AI擺脫輝達的重要一步？DeepSeek用華為晶片接下真實流量，還把程式碼公開了](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_447407f2-4fc3-46df-b6ca-e3ded992ff4a)
-- [Agentic AI引爆新商機！法人看好台積電、鴻海、買進名單一次看](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_013ca5ad-eb8d-47ba-b2f3-20560dd8d7f7)
+- [trimitdown 0.3.2](https://pypi.org/project/trimitdown/0.3.2/)
+- [peasy-ai 1.8.0](https://pypi.org/project/peasy-ai/1.8.0/)
+- [continuity-plane 0.1.0a43](https://pypi.org/project/continuity-plane/0.1.0a43/)
+- [Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms](https://apnews.com/article/ai-nvidia-regulation-congress-cyberattacks-trump-571296332d9ceceef4cef652d0b16436)
+- [Marketer Climbs Off the Corporate Ladder](https://www.practicalecommerce.com/marketer-climbs-off-the-corporate-ladder)
 <!-- NEWS_SECTION_END -->
 
 
