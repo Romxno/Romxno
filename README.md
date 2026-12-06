@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [trimitdown 0.3.2](https://pypi.org/project/trimitdown/0.3.2/)
-- [peasy-ai 1.8.0](https://pypi.org/project/peasy-ai/1.8.0/)
-- [continuity-plane 0.1.0a43](https://pypi.org/project/continuity-plane/0.1.0a43/)
-- [Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms](https://apnews.com/article/ai-nvidia-regulation-congress-cyberattacks-trump-571296332d9ceceef4cef652d0b16436)
-- [Marketer Climbs Off the Corporate Ladder](https://www.practicalecommerce.com/marketer-climbs-off-the-corporate-ladder)
+- [hol-guard 3.62.0a58](https://pypi.org/project/hol-guard/3.62.0a58/)
+- [An American father brought his son from Belarus to the US without the mother’s consent, citing safety concerns; Indiana appeals judges have upheld a custody decision allowing the child to return to his mother](https://timesofindia.indiatimes.com/world/us/an-american-father-brought-his-son-from-belarus-to-the-us-without-the-mothers-consent-citing-safety-concerns-indiana-appeals-judges-have-upheld-a-custody-decision-allowing-the-child-to-return-to-his-mother/articleshow/136483838.cms)
+- [Social Video Ads for Instagram, Facebook & TikTok | Creative Marketing](https://creativemarketingltd.co.uk/done-for-you-social-ads)
+- [Make Your TV an Art Gallery With Free Masterpieces From Top Museums](https://uk.pcmag.com/tvs/167647/make-your-tv-an-art-gallery-with-free-masterpieces-from-top-museums)
+- [Trump ally's 'extraordinary admission' sets off massive firestorm from left and right](https://www.rawstory.com/jensen-huang-trump-2678631701/)
 <!-- NEWS_SECTION_END -->
 
 
