@@ -1,10 +1,9 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [hol-guard 3.62.0a58](https://pypi.org/project/hol-guard/3.62.0a58/)
-- [An American father brought his son from Belarus to the US without the mother’s consent, citing safety concerns; Indiana appeals judges have upheld a custody decision allowing the child to return to his mother](https://timesofindia.indiatimes.com/world/us/an-american-father-brought-his-son-from-belarus-to-the-us-without-the-mothers-consent-citing-safety-concerns-indiana-appeals-judges-have-upheld-a-custody-decision-allowing-the-child-to-return-to-his-mother/articleshow/136483838.cms)
-- [Social Video Ads for Instagram, Facebook & TikTok | Creative Marketing](https://creativemarketingltd.co.uk/done-for-you-social-ads)
-- [Make Your TV an Art Gallery With Free Masterpieces From Top Museums](https://uk.pcmag.com/tvs/167647/make-your-tv-an-art-gallery-with-free-masterpieces-from-top-museums)
-- [Trump ally's 'extraordinary admission' sets off massive firestorm from left and right](https://www.rawstory.com/jensen-huang-trump-2678631701/)
+- [codecraftai-credentials 1.5.0](https://pypi.org/project/codecraftai-credentials/1.5.0/)
+- [codecraftai-foundations 1.4.0](https://pypi.org/project/codecraftai-foundations/1.4.0/)
+- [n24q02m-mnemo 2.28.0b1](https://pypi.org/project/n24q02m-mnemo/2.28.0b1/)
+- [holddown 0.20.0](https://pypi.org/project/holddown/0.20.0/)
 <!-- NEWS_SECTION_END -->
 
 
