@@ -1,9 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [codecraftai-credentials 1.5.0](https://pypi.org/project/codecraftai-credentials/1.5.0/)
-- [codecraftai-foundations 1.4.0](https://pypi.org/project/codecraftai-foundations/1.4.0/)
-- [n24q02m-mnemo 2.28.0b1](https://pypi.org/project/n24q02m-mnemo/2.28.0b1/)
-- [holddown 0.20.0](https://pypi.org/project/holddown/0.20.0/)
+- [58% of Gen Z frontline workers plan to quit over AI frustrations, survey says](https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/)
+- [58% of Gen Z frontline workers plan to quit over AI frustrations, survey says](https://www.zdnet.com/tech/ai-implementation-ukg-workplace-intelligence-survey-gen-z/)
+- [kraal added to PyPI](https://pypi.org/project/kraal/)
+- [arcanum-sdk added to PyPI](https://pypi.org/project/arcanum-sdk/)
+- [On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny](https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/)
 <!-- NEWS_SECTION_END -->
 
 
