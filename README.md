@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [58% of Gen Z frontline workers plan to quit over AI frustrations, survey says](https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/)
-- [58% of Gen Z frontline workers plan to quit over AI frustrations, survey says](https://www.zdnet.com/tech/ai-implementation-ukg-workplace-intelligence-survey-gen-z/)
-- [kraal added to PyPI](https://pypi.org/project/kraal/)
-- [arcanum-sdk added to PyPI](https://pypi.org/project/arcanum-sdk/)
-- [On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny](https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/)
+- [No Signal: The Tech That Died in 2026](https://uk.pcmag.com/news/168958/no-signal-the-tech-that-died-in-2026)
+- [tasksmind 0.3.0](https://pypi.org/project/tasksmind/0.3.0/)
+- [askcrawl 0.2.4](https://pypi.org/project/askcrawl/0.2.4/)
+- [Who is Christopher Rodriguez? 13-year-old accused of stomping Chinese chef Jacky Liang to death on NYC subway faces murder charges. He was 12 on the day of the incident](https://timesofindia.indiatimes.com/world/us/who-is-christopher-rodriguez-13-year-old-accused-of-stomping-chinese-chef-jacky-liang-to-death-on-nyc-subway-faces-murder-charges-he-was-12-on-the-day-of-the-incident/articleshow/136572881.cms)
+- [layer 1.0.145](https://pypi.org/project/layer/1.0.145/)
 <!-- NEWS_SECTION_END -->
 
 
