@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [No Signal: The Tech That Died in 2026](https://uk.pcmag.com/news/168958/no-signal-the-tech-that-died-in-2026)
-- [tasksmind 0.3.0](https://pypi.org/project/tasksmind/0.3.0/)
-- [askcrawl 0.2.4](https://pypi.org/project/askcrawl/0.2.4/)
-- [Who is Christopher Rodriguez? 13-year-old accused of stomping Chinese chef Jacky Liang to death on NYC subway faces murder charges. He was 12 on the day of the incident](https://timesofindia.indiatimes.com/world/us/who-is-christopher-rodriguez-13-year-old-accused-of-stomping-chinese-chef-jacky-liang-to-death-on-nyc-subway-faces-murder-charges-he-was-12-on-the-day-of-the-incident/articleshow/136572881.cms)
-- [layer 1.0.145](https://pypi.org/project/layer/1.0.145/)
+- ['Economy really strong, let’s kill it': Trump rages as US Fed hikes interest rates](https://timesofindia.indiatimes.com/world/us/economy-really-strong-lets-kill-it-trump-rages-as-us-fed-hikes-interest-rates/articleshow/136604955.cms)
+- [NSA Restrictions on AI Cryptography Work](https://mjtsai.com/blog/2026/12/09/nsa-restrictions-on-ai-cryptography-work/)
+- [reinogent 0.3.10](https://pypi.org/project/reinogent/0.3.10/)
+- [Rivian Just Showed Off Its Driverless Uber. The Most Useful New Feature Isn’t Self-Driving](https://biztoc.com/x/05808569d626b1da)
+- [Higgsfield Is Nearing a $15 Billion Valuation. Its Next Bet Isn’t Just on Video](https://biztoc.com/x/ac1e296ac9413d0f)
 <!-- NEWS_SECTION_END -->
 
 
