@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- ['Economy really strong, let’s kill it': Trump rages as US Fed hikes interest rates](https://timesofindia.indiatimes.com/world/us/economy-really-strong-lets-kill-it-trump-rages-as-us-fed-hikes-interest-rates/articleshow/136604955.cms)
-- [NSA Restrictions on AI Cryptography Work](https://mjtsai.com/blog/2026/12/09/nsa-restrictions-on-ai-cryptography-work/)
-- [reinogent 0.3.10](https://pypi.org/project/reinogent/0.3.10/)
-- [Rivian Just Showed Off Its Driverless Uber. The Most Useful New Feature Isn’t Self-Driving](https://biztoc.com/x/05808569d626b1da)
-- [Higgsfield Is Nearing a $15 Billion Valuation. Its Next Bet Isn’t Just on Video](https://biztoc.com/x/ac1e296ac9413d0f)
+- ["This is America. We have Free Speech": Ted Lieu pushes back after Marco Rubio tells reporter to call AI 'SI', says executive orders are not law](https://www.soapcentral.com/entertainment/this-america-we-free-speech-ted-lieu-pushes-back-marco-rubio-tells-reporter-call-ai-si-says-executive-orders-law)
+- [mushin-py 0.22.1](https://pypi.org/project/mushin-py/0.22.1/)
+- [3 Top High-Yield Stocks to Buy for 2027](https://biztoc.com/x/9944823894ce78cf)
+- [Adobe's Beat Hides a Much Bigger Problem](https://biztoc.com/x/2924bb445a6e31c6)
+- [Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate](https://biztoc.com/x/92150f6378c39ed0)
 <!-- NEWS_SECTION_END -->
 
 
