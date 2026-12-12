@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- ["This is America. We have Free Speech": Ted Lieu pushes back after Marco Rubio tells reporter to call AI 'SI', says executive orders are not law](https://www.soapcentral.com/entertainment/this-america-we-free-speech-ted-lieu-pushes-back-marco-rubio-tells-reporter-call-ai-si-says-executive-orders-law)
-- [mushin-py 0.22.1](https://pypi.org/project/mushin-py/0.22.1/)
-- [3 Top High-Yield Stocks to Buy for 2027](https://biztoc.com/x/9944823894ce78cf)
-- [Adobe's Beat Hides a Much Bigger Problem](https://biztoc.com/x/2924bb445a6e31c6)
-- [Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate](https://biztoc.com/x/92150f6378c39ed0)
+- [smoke-code-ai 3.0.0](https://pypi.org/project/smoke-code-ai/3.0.0/)
+- [scc-firewall-manager-sdk 1.25.28](https://pypi.org/project/scc-firewall-manager-sdk/1.25.28/)
+- [OpenAI Brings In Former Uber Executive To Help Shape Its Public Image Ahead Of IPO](https://biztoc.com/x/c9a36d11a7c38a08)
+- [Bipartisan AI safeguards jammed by Congress](https://biztoc.com/x/c5185f183967c7e2)
+- [agentavow-gates added to PyPI](https://pypi.org/project/agentavow-gates/)
 <!-- NEWS_SECTION_END -->
 
 
