@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [smoke-code-ai 3.0.0](https://pypi.org/project/smoke-code-ai/3.0.0/)
-- [scc-firewall-manager-sdk 1.25.28](https://pypi.org/project/scc-firewall-manager-sdk/1.25.28/)
-- [OpenAI Brings In Former Uber Executive To Help Shape Its Public Image Ahead Of IPO](https://biztoc.com/x/c9a36d11a7c38a08)
-- [Bipartisan AI safeguards jammed by Congress](https://biztoc.com/x/c5185f183967c7e2)
-- [agentavow-gates added to PyPI](https://pypi.org/project/agentavow-gates/)
+- [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)
+- [agentfoundry 1.6.3](https://pypi.org/project/agentfoundry/1.6.3/)
+- [Hyperscalers, Health Care, High Quality: Wells Fargo's 2027 Playbook As AI Leverage Hits DotCom Bubble Highs](https://www.zerohedge.com/markets/hyperscalers-health-care-high-quality-wells-fargos-2027-playbook-ai-leverage-hits-dotcom)
+- [Becker senior guard wins St. Cloud Times Athlete of the Week, Nov. 30-Dec. 6](https://www.sctimes.com/story/sports/high-school/2026/12/12/becker-basketball-senior-wins-st-cloud-times-athlete-of-the-week/93209195007/)
+- [Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit](https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html)
 <!-- NEWS_SECTION_END -->
 
 
