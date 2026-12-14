@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)
-- [agentfoundry 1.6.3](https://pypi.org/project/agentfoundry/1.6.3/)
-- [Hyperscalers, Health Care, High Quality: Wells Fargo's 2027 Playbook As AI Leverage Hits DotCom Bubble Highs](https://www.zerohedge.com/markets/hyperscalers-health-care-high-quality-wells-fargos-2027-playbook-ai-leverage-hits-dotcom)
-- [Becker senior guard wins St. Cloud Times Athlete of the Week, Nov. 30-Dec. 6](https://www.sctimes.com/story/sports/high-school/2026/12/12/becker-basketball-senior-wins-st-cloud-times-athlete-of-the-week/93209195007/)
-- [Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit](https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html)
+- [Greer Shrugs Off Beijing's Chip Threats As US-China AI Dialogue Stalls Days Before Trump-Xi Dinner](https://biztoc.com/x/e9f4fbc214d109dc)
+- [Salesforce bets enterprise AI won't be a solo act](https://biztoc.com/x/61ed2eb2a32837a6)
+- [台股上周暴跌4,149點　法人：W底乍現 35K~42K震盪築底](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_31831c62-aa75-443b-a1c9-cdf6d0b40a40)
+- [“算力金属”价格涨跌不一，多因素影响未来走势](https://36kr.com/newsflashes/4111273726313992?f=rss)
+- [orca-design-system 0.4.13](https://pypi.org/project/orca-design-system/0.4.13/)
 <!-- NEWS_SECTION_END -->
 
 
