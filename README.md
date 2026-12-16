@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Greer Shrugs Off Beijing's Chip Threats As US-China AI Dialogue Stalls Days Before Trump-Xi Dinner](https://biztoc.com/x/e9f4fbc214d109dc)
-- [Salesforce bets enterprise AI won't be a solo act](https://biztoc.com/x/61ed2eb2a32837a6)
-- [台股上周暴跌4,149點　法人：W底乍現 35K~42K震盪築底](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_31831c62-aa75-443b-a1c9-cdf6d0b40a40)
-- [“算力金属”价格涨跌不一，多因素影响未来走势](https://36kr.com/newsflashes/4111273726313992?f=rss)
-- [orca-design-system 0.4.13](https://pypi.org/project/orca-design-system/0.4.13/)
+- [謝衣鳯「今早量3次體重每次下降0.45kg」 卓榮泰秒回：恭喜啊](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_e1a9c825-5de1-4e30-9cf8-19ec59062341)
+- [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
+- [While preparing for government job exams, she discovered Korean skincare in 2015; years later, this Mizoram entrepreneur makes sunscreen with bamboo water and works with local farmers](https://timesofindia.indiatimes.com/life-style/people/while-preparing-for-government-job-exams-she-discovered-korean-skincare-in-2015-years-later-this-mizoram-entrepreneur-makes-sunscreen-with-bamboo-water-and-works-with-local-farmers/articleshow/136720551.cms)
+- [用AI幫長輩圓夢拍全家福 新北攜手老大人協會11年培訓276位帶領人](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a7a744e5-8df9-4ab8-a5f1-a4e308b9947f)
+- [AI「駭客末日」數週內引爆？專家教4招自保](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_9b100568-3e3f-492e-8c89-2c034a8c3a79)
 <!-- NEWS_SECTION_END -->
 
 
