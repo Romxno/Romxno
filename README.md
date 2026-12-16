@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [謝衣鳯「今早量3次體重每次下降0.45kg」 卓榮泰秒回：恭喜啊](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_e1a9c825-5de1-4e30-9cf8-19ec59062341)
-- [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
-- [While preparing for government job exams, she discovered Korean skincare in 2015; years later, this Mizoram entrepreneur makes sunscreen with bamboo water and works with local farmers](https://timesofindia.indiatimes.com/life-style/people/while-preparing-for-government-job-exams-she-discovered-korean-skincare-in-2015-years-later-this-mizoram-entrepreneur-makes-sunscreen-with-bamboo-water-and-works-with-local-farmers/articleshow/136720551.cms)
-- [用AI幫長輩圓夢拍全家福 新北攜手老大人協會11年培訓276位帶領人](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a7a744e5-8df9-4ab8-a5f1-a4e308b9947f)
-- [AI「駭客末日」數週內引爆？專家教4招自保](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_9b100568-3e3f-492e-8c89-2c034a8c3a79)
+- [NetEase Cloud Music (SEHK:9899) Stock Still Looks Below Fair Value On Cash Flow](https://biztoc.com/x/1a28a170c6d4eaee)
+- [power-flowkit 2.7.0](https://pypi.org/project/power-flowkit/2.7.0/)
+- [At CES 2027, AI Will Be Everywhere](https://www.forrester.com/blogs/at-ces-2027-ai-will-be-everywhere/)
+- [Meta and Yuvaa’s release anti-scam anthem, a musical face-off between Adnan Sami and Adnan Scammy](https://timesofindia.indiatimes.com/technology/tech-news/meta-and-yuvaas-release-anti-scam-anthem-a-musical-face-off-between-adnan-sami-and-adnan-scammy/articleshow/136765552.cms)
+- [Palantir Expands Zeta Partnership To Help Businesses Train and Own Their AI Models](https://biztoc.com/x/7426d4911672228f)
 <!-- NEWS_SECTION_END -->
 
 
