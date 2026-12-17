@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [NetEase Cloud Music (SEHK:9899) Stock Still Looks Below Fair Value On Cash Flow](https://biztoc.com/x/1a28a170c6d4eaee)
-- [power-flowkit 2.7.0](https://pypi.org/project/power-flowkit/2.7.0/)
-- [At CES 2027, AI Will Be Everywhere](https://www.forrester.com/blogs/at-ces-2027-ai-will-be-everywhere/)
-- [Meta and Yuvaa’s release anti-scam anthem, a musical face-off between Adnan Sami and Adnan Scammy](https://timesofindia.indiatimes.com/technology/tech-news/meta-and-yuvaas-release-anti-scam-anthem-a-musical-face-off-between-adnan-sami-and-adnan-scammy/articleshow/136765552.cms)
-- [Palantir Expands Zeta Partnership To Help Businesses Train and Own Their AI Models](https://biztoc.com/x/7426d4911672228f)
+- [Community Health Systems’ Bordron Says a Simpler Tech Stack Must Come Before AI at Scale](https://healthsystemcio.com/2026/12/16/simplify-tech-stack-before-ai/)
+- [Grub Street’s 20 Most-Read Stories of 2026](https://www.grubstreet.com/2026/12/grub-street-top-20-stories-2026.html)
+- [Industrial AI is moving faster than the safeguards needed to scale it](https://www.techradar.com/pro/industrial-ai-is-moving-faster-than-the-safeguards-needed-to-scale-it)
+- [Who is Pranav Bhasin? All about the director whose Priyanka Chopra Jonas-backed short 'We Were Here' is eyeing an Oscar nomination](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/who-is-pranav-bhasin-all-about-the-director-whose-priyanka-chopra-jonas-backed-short-we-were-here-is-eyeing-an-oscar-nomination/articleshow/136789218.cms)
+- [ChatGPT reconstructed 4 shredded documents from a pile of paper fragments](https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes)
 <!-- NEWS_SECTION_END -->
 
 
