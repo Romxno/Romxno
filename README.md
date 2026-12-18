@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Community Health Systems’ Bordron Says a Simpler Tech Stack Must Come Before AI at Scale](https://healthsystemcio.com/2026/12/16/simplify-tech-stack-before-ai/)
-- [Grub Street’s 20 Most-Read Stories of 2026](https://www.grubstreet.com/2026/12/grub-street-top-20-stories-2026.html)
-- [Industrial AI is moving faster than the safeguards needed to scale it](https://www.techradar.com/pro/industrial-ai-is-moving-faster-than-the-safeguards-needed-to-scale-it)
-- [Who is Pranav Bhasin? All about the director whose Priyanka Chopra Jonas-backed short 'We Were Here' is eyeing an Oscar nomination](https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/who-is-pranav-bhasin-all-about-the-director-whose-priyanka-chopra-jonas-backed-short-we-were-here-is-eyeing-an-oscar-nomination/articleshow/136789218.cms)
-- [ChatGPT reconstructed 4 shredded documents from a pile of paper fragments](https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes)
+- [There are some important questions to answer about the new State investment scheme](https://www.irishtimes.com/your-money/2026/12/17/there-are-some-important-questions-to-answer-about-the-new-state-investment-scheme/)
+- [디캠프, 스케일업 프로그램 ‘디캠프 배치’ 9기 스타트업 10곳 선정](https://besuccess.com/?p=188936)
+- [[Kindle] Consentience: What We Agreed to by Sam Ash Muir (AI Sci-Fi Novella) $0 (Was $7.81) @ Amazon AU](https://www.ozbargain.com.au/node/989409)
+- [The growing appeal of bespoke cars](https://timesofindia.indiatimes.com/life-style/spotlight/how-indian-car-owners-are-customising-their-luxury-cars/articleshow/136818311.cms)
+- [Assembly Speaker Rahul Narwekar rejects Sanjay Raut’s charges, cites Raigad records](https://timesofindia.indiatimes.com/city/nagpur/assembly-speaker-rahul-narwekar-rejects-sanjay-rauts-charges-cites-raigad-records/articleshow/136819801.cms)
 <!-- NEWS_SECTION_END -->
 
 
