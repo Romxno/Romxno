@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [There are some important questions to answer about the new State investment scheme](https://www.irishtimes.com/your-money/2026/12/17/there-are-some-important-questions-to-answer-about-the-new-state-investment-scheme/)
-- [디캠프, 스케일업 프로그램 ‘디캠프 배치’ 9기 스타트업 10곳 선정](https://besuccess.com/?p=188936)
-- [[Kindle] Consentience: What We Agreed to by Sam Ash Muir (AI Sci-Fi Novella) $0 (Was $7.81) @ Amazon AU](https://www.ozbargain.com.au/node/989409)
-- [The growing appeal of bespoke cars](https://timesofindia.indiatimes.com/life-style/spotlight/how-indian-car-owners-are-customising-their-luxury-cars/articleshow/136818311.cms)
-- [Assembly Speaker Rahul Narwekar rejects Sanjay Raut’s charges, cites Raigad records](https://timesofindia.indiatimes.com/city/nagpur/assembly-speaker-rahul-narwekar-rejects-sanjay-rauts-charges-cites-raigad-records/articleshow/136819801.cms)
+- ['How old do u want me to be': Leaked texts reveal 'kindness influencer' Calum Fentie's creepy response when asked for his age - as the Mail confronts him at court over sexual touching and recording charges](https://www.dailymail.com/news/article-16375987/calum-fentie-kindness-influencer-sexual-touching-court-snapchat.html)
+- [Second Doping Offence: Hammer Thrower Faces Eight-Year Ban](https://www.rediff.com/sports/report/hammer-thrower-nirbhay-choudhary-faces-eight-year-doping-ban/20261218.htm)
+- [Why warmer water could improve cooling efficiency in AI data centers](https://www.techradar.com/pro/why-warmer-water-could-improve-cooling-efficiency-in-ai-data-centers)
+- [A musical break between reading](https://timesofindia.indiatimes.com/life-style/spotlight/a-musical-break-between-reading/articleshow/136849552.cms)
+- [Rich Text Variables by Goreium lnteractive](https://assetstore.unity.com/packages/tools/utilities/rich-text-variables-417292)
 <!-- NEWS_SECTION_END -->
 
 
