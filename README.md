@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- ['How old do u want me to be': Leaked texts reveal 'kindness influencer' Calum Fentie's creepy response when asked for his age - as the Mail confronts him at court over sexual touching and recording charges](https://www.dailymail.com/news/article-16375987/calum-fentie-kindness-influencer-sexual-touching-court-snapchat.html)
-- [Second Doping Offence: Hammer Thrower Faces Eight-Year Ban](https://www.rediff.com/sports/report/hammer-thrower-nirbhay-choudhary-faces-eight-year-doping-ban/20261218.htm)
-- [Why warmer water could improve cooling efficiency in AI data centers](https://www.techradar.com/pro/why-warmer-water-could-improve-cooling-efficiency-in-ai-data-centers)
-- [A musical break between reading](https://timesofindia.indiatimes.com/life-style/spotlight/a-musical-break-between-reading/articleshow/136849552.cms)
-- [Rich Text Variables by Goreium lnteractive](https://assetstore.unity.com/packages/tools/utilities/rich-text-variables-417292)
+- [nucleusiq 0.7.15](https://pypi.org/project/nucleusiq/0.7.15/)
+- [ueagentdevkit 0.16.0](https://pypi.org/project/ueagentdevkit/0.16.0/)
+- [orkestr 0.15.0](https://pypi.org/project/orkestr/0.15.0/)
+- [南市榮協會年度會長交接暨幹部授證 與六校簽署產學合作備忘錄拓展輔導資源](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_93bbc778-39e7-4431-a2f2-3c6a2d35f692)
+- [trustgraph-vertexai 3.2.0b15](https://pypi.org/project/trustgraph-vertexai/3.2.0b15/)
 <!-- NEWS_SECTION_END -->
 
 
