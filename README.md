@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [nucleusiq 0.7.15](https://pypi.org/project/nucleusiq/0.7.15/)
-- [ueagentdevkit 0.16.0](https://pypi.org/project/ueagentdevkit/0.16.0/)
-- [orkestr 0.15.0](https://pypi.org/project/orkestr/0.15.0/)
-- [南市榮協會年度會長交接暨幹部授證 與六校簽署產學合作備忘錄拓展輔導資源](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_93bbc778-39e7-4431-a2f2-3c6a2d35f692)
-- [trustgraph-vertexai 3.2.0b15](https://pypi.org/project/trustgraph-vertexai/3.2.0b15/)
+- [Show HN: MCPSentinelBaran – local MCP security scans with signed evidence](https://aoodiakdiro0001-ops.github.io/baran-cli-tools/)
+- [AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich](https://www.livemint.com/companies/people/ai-could-wipe-out-millions-of-jobs-why-microsoft-ai-chief-mustafa-suleyman-wants-to-tax-the-rich-11797771760478.html)
+- [We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says](https://futurism.com/artificial-intelligence/anthropic-no-longer-control-ai)
+- [Minnesota legislature shamed into restoring Easter onto official calendar after 'delibberately' deleting Christian festival while adding Muslim celebration of Eid](https://www.dailymail.com/news/article-16383579/minnesota-easter-calendar.html)
+- [awesome-osint — Updated!](https://kitploit.com/en/posts/awesome-osint-811c21bd4126c826)
 <!-- NEWS_SECTION_END -->
 
 
