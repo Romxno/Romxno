@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Show HN: MCPSentinelBaran – local MCP security scans with signed evidence](https://aoodiakdiro0001-ops.github.io/baran-cli-tools/)
-- [AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich](https://www.livemint.com/companies/people/ai-could-wipe-out-millions-of-jobs-why-microsoft-ai-chief-mustafa-suleyman-wants-to-tax-the-rich-11797771760478.html)
-- [We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says](https://futurism.com/artificial-intelligence/anthropic-no-longer-control-ai)
-- [Minnesota legislature shamed into restoring Easter onto official calendar after 'delibberately' deleting Christian festival while adding Muslim celebration of Eid](https://www.dailymail.com/news/article-16383579/minnesota-easter-calendar.html)
-- [awesome-osint — Updated!](https://kitploit.com/en/posts/awesome-osint-811c21bd4126c826)
+- [New Samsung The First Look video teaser revisits TV milestones before CES 2027](https://www.sammobile.com/news/new-samsung-the-first-look-teaser-revisits-tv-milestones-ces-2027/)
+- [xoenglish-mcp added to PyPI](https://pypi.org/project/xoenglish-mcp/)
+- [notari 0.8.0](https://pypi.org/project/notari/0.8.0/)
+- [mistralai-evaluations 0.12.1](https://pypi.org/project/mistralai-evaluations/0.12.1/)
+- [cuvis-ai 0.24.4](https://pypi.org/project/cuvis-ai/0.24.4/)
 <!-- NEWS_SECTION_END -->
 
 
