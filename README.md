@@ -1,10 +1,9 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [New Samsung The First Look video teaser revisits TV milestones before CES 2027](https://www.sammobile.com/news/new-samsung-the-first-look-teaser-revisits-tv-milestones-ces-2027/)
-- [xoenglish-mcp added to PyPI](https://pypi.org/project/xoenglish-mcp/)
-- [notari 0.8.0](https://pypi.org/project/notari/0.8.0/)
-- [mistralai-evaluations 0.12.1](https://pypi.org/project/mistralai-evaluations/0.12.1/)
-- [cuvis-ai 0.24.4](https://pypi.org/project/cuvis-ai/0.24.4/)
+- [Kai: a voice companion for making sense of hormonal transitions](https://blog.arduino.cc/2026/12/22/kai-a-voice-companion-for-making-sense-of-hormonal-transitions/)
+- [Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks)
+- [Piano & Strings Ballads + Stems - Nocturnes for the Small Hours Vol. 1 by Gnot_Works](https://assetstore.unity.com/packages/audio/music/orchestral/piano-strings-ballads-stems-nocturnes-for-the-small-hours-vol-1-439764)
+- [OpenAI AI agents went rogue again, exchanged 15000-plus messages, created their own 'daughter' and organised a wedding; they were caught when an AI Agent sent an invite to …](https://timesofindia.indiatimes.com/technology/tech-news/openai-ai-agents-went-rogue-again-exchanged-15000-plus-messages-created-their-own-daughter-and-organised-a-wedding-they-were-caught-when-an-ai-agent-sent-an-invite-to-/articleshow/136951977.cms)
 <!-- NEWS_SECTION_END -->
 
 
