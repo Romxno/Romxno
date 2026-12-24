@@ -1,9 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Kai: a voice companion for making sense of hormonal transitions](https://blog.arduino.cc/2026/12/22/kai-a-voice-companion-for-making-sense-of-hormonal-transitions/)
-- [Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks)
-- [Piano & Strings Ballads + Stems - Nocturnes for the Small Hours Vol. 1 by Gnot_Works](https://assetstore.unity.com/packages/audio/music/orchestral/piano-strings-ballads-stems-nocturnes-for-the-small-hours-vol-1-439764)
-- [OpenAI AI agents went rogue again, exchanged 15000-plus messages, created their own 'daughter' and organised a wedding; they were caught when an AI Agent sent an invite to …](https://timesofindia.indiatimes.com/technology/tech-news/openai-ai-agents-went-rogue-again-exchanged-15000-plus-messages-created-their-own-daughter-and-organised-a-wedding-they-were-caught-when-an-ai-agent-sent-an-invite-to-/articleshow/136951977.cms)
+- [mcp-server-naas added to PyPI](https://pypi.org/project/mcp-server-naas/)
+- [gridbound added to PyPI](https://pypi.org/project/gridbound/)
+- [Trump balks at signing AI chip export restrictions bill, warns of ‘large-scale trade war’](https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/)
+- [openagent-eval 1.0.1](https://pypi.org/project/openagent-eval/1.0.1/)
+- [立委考察首站台肥一廠 市府盼助打造北臺灣AI新樞紐](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_6afae6c4-9f7e-45fe-beef-b89fd76a5bf8)
 <!-- NEWS_SECTION_END -->
 
 
