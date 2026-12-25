@@ -1,10 +1,9 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [mcp-server-naas added to PyPI](https://pypi.org/project/mcp-server-naas/)
-- [gridbound added to PyPI](https://pypi.org/project/gridbound/)
-- [Trump balks at signing AI chip export restrictions bill, warns of ‘large-scale trade war’](https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/)
-- [openagent-eval 1.0.1](https://pypi.org/project/openagent-eval/1.0.1/)
-- [立委考察首站台肥一廠 市府盼助打造北臺灣AI新樞紐](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_6afae6c4-9f7e-45fe-beef-b89fd76a5bf8)
+- [5 2027 Sci-Fi Books We’re Already Excited About (And We Definitely Need a Movie For #5)](https://comicbook.com/movies/list/5-2027-sci-fi-books-were-already-excited-about-and-we-definitely-need-a-movie-for-5/)
+- [Green Tribunal Allows Sports At Raipur Stadium](https://www.rediff.com/sports/report/ngt-lifts-stay-on-sports-at-raipur-international-cricket-stadium/20261224.htm)
+- [Thursday: Hili Dialogue](https://whyevolutionistrue.com/2026/12/24/thursday-hili-dialogue-615/)
+- [How could US chip laws impact China and global trade?](https://www.digitaljournal.com/article/how-could-us-chip-laws-impact-china-and-global-trade/)
 <!-- NEWS_SECTION_END -->
 
 
