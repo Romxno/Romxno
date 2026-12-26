@@ -1,9 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [5 2027 Sci-Fi Books We’re Already Excited About (And We Definitely Need a Movie For #5)](https://comicbook.com/movies/list/5-2027-sci-fi-books-were-already-excited-about-and-we-definitely-need-a-movie-for-5/)
-- [Green Tribunal Allows Sports At Raipur Stadium](https://www.rediff.com/sports/report/ngt-lifts-stay-on-sports-at-raipur-international-cricket-stadium/20261224.htm)
-- [Thursday: Hili Dialogue](https://whyevolutionistrue.com/2026/12/24/thursday-hili-dialogue-615/)
-- [How could US chip laws impact China and global trade?](https://www.digitaljournal.com/article/how-could-us-chip-laws-impact-china-and-global-trade/)
+- [horuseye added to PyPI](https://pypi.org/project/horuseye/)
+- [Camera Raw 19.1 Can Now Remove Reflections From Glasses Without Generative AI](https://fstoppers.com/education/camera-raw-191-can-now-remove-reflections-glasses-without-generative-ai-906150)
+- [韩国关税厅称疑似AI网络攻击致约86万人信息或泄露](https://36kr.com/newsflashes/4127583373285892?f=rss)
+- [skill-pack 0.43.0](https://pypi.org/project/skill-pack/0.43.0/)
+- [cotilla added to PyPI](https://pypi.org/project/cotilla/)
 <!-- NEWS_SECTION_END -->
 
 
