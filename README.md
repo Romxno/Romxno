@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [horuseye added to PyPI](https://pypi.org/project/horuseye/)
-- [Camera Raw 19.1 Can Now Remove Reflections From Glasses Without Generative AI](https://fstoppers.com/education/camera-raw-191-can-now-remove-reflections-glasses-without-generative-ai-906150)
-- [韩国关税厅称疑似AI网络攻击致约86万人信息或泄露](https://36kr.com/newsflashes/4127583373285892?f=rss)
-- [skill-pack 0.43.0](https://pypi.org/project/skill-pack/0.43.0/)
-- [cotilla added to PyPI](https://pypi.org/project/cotilla/)
+- [Inflation-weary shoppers turn to AI agents to spot discounts](https://biztoc.com/x/ffe1eba7f9f16c17)
+- [How AI is "dramatically" redefining the way Congress does its work](https://biztoc.com/x/219a7fb8cce95bf8)
+- [Corporate America’s Pricing Habits Pose a Challenge for the Fed](https://biztoc.com/x/15fe31a916a43e7b)
+- [Lucille Ball's Son Starred As An AI Genius In A Bizarre '80s Sci-Fi Series](https://www.bgr.com/2355341/lucille-ball-son-desi-arnaz-jr-star-bizarre-sci-fi-show-automan/)
+- [multicloud-cli 0.44.0](https://pypi.org/project/multicloud-cli/0.44.0/)
 <!-- NEWS_SECTION_END -->
 
 
