@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Inflation-weary shoppers turn to AI agents to spot discounts](https://biztoc.com/x/ffe1eba7f9f16c17)
-- [How AI is "dramatically" redefining the way Congress does its work](https://biztoc.com/x/219a7fb8cce95bf8)
-- [Corporate America’s Pricing Habits Pose a Challenge for the Fed](https://biztoc.com/x/15fe31a916a43e7b)
-- [Lucille Ball's Son Starred As An AI Genius In A Bizarre '80s Sci-Fi Series](https://www.bgr.com/2355341/lucille-ball-son-desi-arnaz-jr-star-bizarre-sci-fi-show-automan/)
-- [multicloud-cli 0.44.0](https://pypi.org/project/multicloud-cli/0.44.0/)
+- [The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield | TechCrunch](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)
+- [sailfork 0.175.1](https://pypi.org/project/sailfork/0.175.1/)
+- [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+- [File Manager v3.8.7](https://post.rlsbb.cc/file-manager-v3-8-7/)
+- [qassert 0.3.1](https://pypi.org/project/qassert/0.3.1/)
 <!-- NEWS_SECTION_END -->
 
 
