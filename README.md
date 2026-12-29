@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield | TechCrunch](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)
-- [sailfork 0.175.1](https://pypi.org/project/sailfork/0.175.1/)
-- [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
-- [File Manager v3.8.7](https://post.rlsbb.cc/file-manager-v3-8-7/)
-- [qassert 0.3.1](https://pypi.org/project/qassert/0.3.1/)
+- [How to build AI agents without coding](https://blog.hubspot.com/marketing/build-ai-agents-without-coding)
+- [《社論》美中貿易角力 再添全球經貿不確定性](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4b4015cf-6431-43fc-afd6-24b64a877ca5)
+- [報業辦性平、媒體自律座談](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a4e152b6-357e-479e-a8b1-4329834ccc42)
+- [Humanoid robots in Africa: Can the continent build its own?](https://www.dw.com/en/humanoid-robots-future-work/a-80288161)
+- [Happy birthday Salman Khan: Bhaijaan greets fans in black vest from bulletproof balcony at Galaxy Apartments; skips birthday bash at farmhouse](https://www.ibtimes.co.in/salman-khan-turns-61-bhaijaan-greets-fans-black-vest-bulletproof-balcony-galaxy-apartments-909544)
 <!-- NEWS_SECTION_END -->
 
 
