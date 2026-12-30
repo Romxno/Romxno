@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [How to build AI agents without coding](https://blog.hubspot.com/marketing/build-ai-agents-without-coding)
-- [《社論》美中貿易角力 再添全球經貿不確定性](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4b4015cf-6431-43fc-afd6-24b64a877ca5)
-- [報業辦性平、媒體自律座談](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a4e152b6-357e-479e-a8b1-4329834ccc42)
-- [Humanoid robots in Africa: Can the continent build its own?](https://www.dw.com/en/humanoid-robots-future-work/a-80288161)
-- [Happy birthday Salman Khan: Bhaijaan greets fans in black vest from bulletproof balcony at Galaxy Apartments; skips birthday bash at farmhouse](https://www.ibtimes.co.in/salman-khan-turns-61-bhaijaan-greets-fans-black-vest-bulletproof-balcony-galaxy-apartments-909544)
+- [Ray Dalio Says Humans Have ‘Invented a New Species’ With AI, Warns It Will ‘Probably Be More Intelligent and…](https://biztoc.com/x/e6f236968732ef50)
+- [tracebloc 7.2.1](https://pypi.org/project/tracebloc/7.2.1/)
+- [Why AI Customers Begin to Seek Nvidia Chip Alternatives](https://biztoc.com/x/4d18d3ace9a8aaa1)
+- [What's Going On With Sandisk Stock Tuesday?](https://biztoc.com/x/d7a065a02ac208f0)
+- [Can AI Spending Save Western Digital Stock From China’s Memory Push and New Export Rules?](https://biztoc.com/x/b4609b49c04a3631)
 <!-- NEWS_SECTION_END -->
 
 
