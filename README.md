@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [Ray Dalio Says Humans Have ‘Invented a New Species’ With AI, Warns It Will ‘Probably Be More Intelligent and…](https://biztoc.com/x/e6f236968732ef50)
-- [tracebloc 7.2.1](https://pypi.org/project/tracebloc/7.2.1/)
-- [Why AI Customers Begin to Seek Nvidia Chip Alternatives](https://biztoc.com/x/4d18d3ace9a8aaa1)
-- [What's Going On With Sandisk Stock Tuesday?](https://biztoc.com/x/d7a065a02ac208f0)
-- [Can AI Spending Save Western Digital Stock From China’s Memory Push and New Export Rules?](https://biztoc.com/x/b4609b49c04a3631)
+- [AI與晶片股帶動日韓股市封關全年漲逾20%！兩大市場下半年皆自6月歷史高點大幅回吐](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8c63de70-ae2e-4bd7-a7c4-6a26010e0647)
+- [Show HN: Make a religion and install it on your AI agent](https://sayaimen.com/)
+- [tagteam 3.14.25](https://pypi.org/project/tagteam/3.14.25/)
+- [Prime Members: Project Cloud Men's Genuine Leather Shearling Slippers (Various Sizes) $29.90](https://slickdeals.net/f/20607738-prime-members-project-cloud-men-s-genuine-leather-shearling-slippers-various-sizes-29-90)
+- [llama-index-llms-oathbreaker 0.1.6](https://pypi.org/project/llama-index-llms-oathbreaker/0.1.6/)
 <!-- NEWS_SECTION_END -->
 
 
