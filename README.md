@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [AI與晶片股帶動日韓股市封關全年漲逾20%！兩大市場下半年皆自6月歷史高點大幅回吐](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8c63de70-ae2e-4bd7-a7c4-6a26010e0647)
-- [Show HN: Make a religion and install it on your AI agent](https://sayaimen.com/)
-- [tagteam 3.14.25](https://pypi.org/project/tagteam/3.14.25/)
-- [Prime Members: Project Cloud Men's Genuine Leather Shearling Slippers (Various Sizes) $29.90](https://slickdeals.net/f/20607738-prime-members-project-cloud-men-s-genuine-leather-shearling-slippers-various-sizes-29-90)
-- [llama-index-llms-oathbreaker 0.1.6](https://pypi.org/project/llama-index-llms-oathbreaker/0.1.6/)
+- [ICICI Bank app, net banking down: Bank shares update; says: 'This incident is not linked to...'](https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-net-banking-down-bank-shares-update-says-this-incident-is-not-linked-to-/articleshow/137202962.cms)
+- [Xi Makes New Year ‘Reunification’ Pitch to Taiwan Days After Trump Calls Island Nation ‘China’](https://www.mediaite.com/media/news/xi-makes-new-year-reunification-pitch-to-taiwan-days-after-trump-calls-island-nation-china/)
+- [riskrouter-recorder 0.4.0](https://pypi.org/project/riskrouter-recorder/0.4.0/)
+- [Goodbye to painted walls: what interior designers are choosing instead](https://www.homedit.com/goodbye-to-painted-walls-what-interior-designers-are-choosing-instead/)
+- [public-ai-python 1.0.101](https://pypi.org/project/public-ai-python/1.0.101/)
 <!-- NEWS_SECTION_END -->
 
 
