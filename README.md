@@ -1,10 +1,10 @@
 ## 📰 Latest Tech News
 <!-- NEWS_SECTION_START -->
-- [ICICI Bank app, net banking down: Bank shares update; says: 'This incident is not linked to...'](https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-net-banking-down-bank-shares-update-says-this-incident-is-not-linked-to-/articleshow/137202962.cms)
-- [Xi Makes New Year ‘Reunification’ Pitch to Taiwan Days After Trump Calls Island Nation ‘China’](https://www.mediaite.com/media/news/xi-makes-new-year-reunification-pitch-to-taiwan-days-after-trump-calls-island-nation-china/)
-- [riskrouter-recorder 0.4.0](https://pypi.org/project/riskrouter-recorder/0.4.0/)
-- [Goodbye to painted walls: what interior designers are choosing instead](https://www.homedit.com/goodbye-to-painted-walls-what-interior-designers-are-choosing-instead/)
-- [public-ai-python 1.0.101](https://pypi.org/project/public-ai-python/1.0.101/)
+- [mikey-pro-ruff-config 10.4.2](https://pypi.org/project/mikey-pro-ruff-config/10.4.2/)
+- [2027 Memes for Starting The New Year With a New You (January 1, 2027)](https://cheezburger.com/47819781/2027-memes-for-starting-the-new-year-with-a-new-you-january-1-2027)
+- [PTE Request for Segurium (el)](https://make.wordpress.org/polyglots/2027/01/01/pte-request-for-segurium-el/)
+- [langfn 0.0.2](https://pypi.org/project/langfn/0.0.2/)
+- [codegraphcontext 0.8.0](https://pypi.org/project/codegraphcontext/0.8.0/)
 <!-- NEWS_SECTION_END -->
 
 
